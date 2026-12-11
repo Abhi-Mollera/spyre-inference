@@ -78,3 +78,10 @@ tests:
   - test_name: serve_granite412-8b-fp8_tp4_rag
     server_parameters:
       model: ibm-granite/granite-4.2-8b-fp8
+
+  # ---------------------------------------------------------------------------
+  # Gemma 4 31B IT — text
+  # ---------------------------------------------------------------------------
+  - test_name: serve_gemma4-31b-it_tp4_rag
+    server_parameters:
+      model: google/gemma-4-31B-it
