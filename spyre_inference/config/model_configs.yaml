@@ -31,6 +31,9 @@ models:
     platforms: [x86_64, s390x, ppc64le]
     serving_configs:
       - tp_size: 4
+        max_model_len: 4096
+        max_num_seqs: 32
+      - tp_size: 4
         max_model_len: 32768
         max_num_seqs: 32
 
@@ -38,6 +41,9 @@ models:
   google/gemma-4-31B-it:
     platforms: [x86_64, s390x, ppc64le]
     serving_configs:
+      - tp_size: 4
+        max_model_len: 4096
+        max_num_seqs: 32
       - tp_size: 4
         max_model_len: 32768
         max_num_seqs: 32
