@@ -98,6 +98,9 @@ models:
     platforms: [x86_64, s390x, ppc64le]
     serving_configs:
       - tp_size: 1
+        max_model_len: 128
+        max_num_seqs: 8
+      - tp_size: 1
         max_model_len: 256
         max_num_seqs: 8
       - tp_size: 1
@@ -107,6 +110,9 @@ models:
   sentence-transformers/all-MiniLM-L12-v2:
     platforms: [x86_64, s390x, ppc64le]
     serving_configs:
+      - tp_size: 1
+        max_model_len: 128
+        max_num_seqs: 8
       - tp_size: 1
         max_model_len: 256
         max_num_seqs: 8
