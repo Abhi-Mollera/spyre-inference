@@ -95,10 +95,23 @@ models:
   # ---- Encoder / Embedding models (TP=1, pooling) -------------------------
 
   sentence-transformers/all-MiniLM-L6-v2:
-    platforms: [x86_64, s390x]
+    platforms: [x86_64, s390x, ppc64le]
     serving_configs:
       - tp_size: 1
         max_model_len: 256
+        max_num_seqs: 8
+      - tp_size: 1
+        max_model_len: 512
+        max_num_seqs: 8
+
+  sentence-transformers/all-MiniLM-L12-v2:
+    platforms: [x86_64, s390x, ppc64le]
+    serving_configs:
+      - tp_size: 1
+        max_model_len: 256
+        max_num_seqs: 8
+      - tp_size: 1
+        max_model_len: 512
         max_num_seqs: 8
 
   sentence-transformers/all-roberta-large-v1:

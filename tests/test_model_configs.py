@@ -59,6 +59,7 @@ def test_all_configs_are_typed():
         "ibm-granite/granite-4.1-8b-fp8",
         "ibm-granite/granite-vision-4.1-4b",
         "sentence-transformers/all-MiniLM-L6-v2",
+        "sentence-transformers/all-MiniLM-L12-v2",
         "sentence-transformers/all-roberta-large-v1",
         "openai/clip-vit-base-patch32",
         "ibm-granite/granite-embedding-30m-english",

@@ -274,3 +274,20 @@ tests:
       dataset-name: random-rerank
       max-concurrency: 256
       num-prompts: 10000
+
+  # ---------------------------------------------------------------------------
+  # MiniLM-L12-v2
+  # ---------------------------------------------------------------------------
+  - test_name: serve_all-MiniLM-L12-v2_mc8
+    server_parameters:
+      model: sentence-transformers/all-MiniLM-L12-v2
+      max-num-seqs: 8
+    parameters:
+      max-concurrency: 8
+
+  - test_name: serve_all-MiniLM-L12-v2_mc16
+    server_parameters:
+      model: sentence-transformers/all-MiniLM-L12-v2
+      max-num-seqs: 8
+    parameters:
+      max-concurrency: 16
